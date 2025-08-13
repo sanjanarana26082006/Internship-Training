@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student</title>
+    <style>
+        #para1 {
+            text-align: center;
+            background-color: #0004ff;
+            font-family: 'Lora', serif;
+        }
+        #para2 {
+            text-align: center;
+        }
+        .button-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #04203f;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            text-align: center;
+            cursor: pointer;
+            line-height: 1;
+        }
+        .button-link:hover {
+            background-color: #0056b3;
+        }
+        /* Container for buttons */
+        .center-container {
+            display: flex;
+            justify-content: flex-end; /* Aligns buttons to the right */
+            align-items:end; /* Vertically aligns items */
+            gap: 20px; /* Spacing between buttons */
+            width: 100%; /* Full screen width */
+            padding: 10px;
+            box-sizing: border-box;
+            background: rgba(255, 255, 255, 0.2); /* Slight white overlay for readability */
+            border-radius: 5px;
+            margin-right: 0; /* Removed unnecessary margin */
+        }
+        .title {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 24px;
+            color: rgb(240, 240, 240); /* Improved contrast */
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7); /* Text outline for readability */
+            background-color: rgb(12, 17, 65);
+        }
+        /* Ensure consistent sizing */
+        * {
+            box-sizing: border-box;
+        }
+        /* Background image for the body */
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            min-height: 100vh; /* Full viewport height */
+            background-image: url('1912151.jpg'); /* Placeholder image */
+            background-size: cover; /* Scales image to cover screen */
+            background-position: center; /* Centers image */
+            background-repeat: no-repeat; /* Prevents tiling */
+            background-attachment: fixed; /* Keeps image fixed when scrolling */
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2; /* Light gray for even rows */
+        }
+        tr:nth-child(odd) {
+            background-color: #ffffff; /* White for odd rows */
+        }
+        img {
+            width: 50px; /* Fixed width for images */
+            height: 50px; /* Fixed height for images */
+            object-fit: cover; /* Ensures image fits within dimensions */
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1 style="text-align:center">Shri Ramswaroop Memorial College of Engineering and Management</h1>
+    <hr/> -->
+    <h1 class="title">UNIVERSITY OF OXFORD,LONDON</h1>
+    <br/>
+    <div class="center-container">
+        <a href="STUDENT_PORTAL.html" target="_blank" class="button-link">HOME</a>
+        <a href="shome.html" target="_blank" class="button-link">ABOUT</a>
+        <a href="scontact.html" target="_blank" class="button-link">CONTACT</a>
+        <a href="student.html" target="_blank" class="button-link">STUDENT DETAILS</a>
+        <a href="faculty.html" target="_blank" class="button-link">FACULTY DETAILS</a>
+    </div>
+    <h1 style="text-align:center">Student Record</h1>
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th colspan="2">Name</th>
+            <th>Age</th>
+            <th colspan="3">Address</th>
+            <th>Year</th>
+            <th>Branch</th>
+            <th>Image</th>
+        </tr>
+        <tr>
+            <td></td>
+            <td>First Name</td>
+            <td>Second Name</td>
+            <td></td>
+            <td>Country</td>
+            <td>State</td>
+            <td>City</td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Sanjana</td>
+            <td>Rana</td>
+            <td>18</td>
+            <td>India</td>
+            <td>UP</td>
+            <td>Lucknow</td>
+            <td>2</td>
+            <td>CSE</td>
+            <td><img alt="Student Image" src="download.webp"></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sanjana</td>
+            <td>Rana</td>
+            <td>18</td>
+            <td>India</td>
+            <td>UP</td>
+            <td>Lucknow</td>
+            <td>2</td>
+            <td>CSE</td>
+            <td><img alt="Student Image" src="download.webp"></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Sanjana</td>
+            <td>Rana</td>
+            <td>18</td>
+            <td>India</td>
+            <td>UP</td>
+            <td>Lucknow</td>
+            <td>2</td>
+            <td>CSE</td>
+            <td><img alt="Student Image" src="download.webp"></td>
+        </tr>
+    </table>
+</body>
+</html>
